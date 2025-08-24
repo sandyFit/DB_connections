@@ -1,0 +1,44 @@
+# --- Virtual environments ---
+db_connection/
+.env/           # if your venv is named like this
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# --- Environment & secrets ---
+.env            # your environment variables
+*.env           # in case you use multiple
+*.secret        # custom secret files
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp           # vim swap files
+
+# --- OS junk ---
+.DS_Store       # macOS
+Thumbs.db       # Windows
+
+# --- Packaging / Build ---
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- Logs & Debug ---
+*.log
+*.pid
+*.out
+
+# --- Coverage / Testing ---
+htmlcov/
+.coverage
+coverage.xml
+.pytest_cache/
+.tox/
+.mypy_cache/
+.pyre/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
